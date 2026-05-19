@@ -83,7 +83,7 @@ interface GameApiService {
 
 object ApiClient {
 
-    private const val BASE_URL = "servergame-production-6008.up.railway.app" // 🔁 Replace with your Railway URL
+    private const val BASE_URL = "https://servergame-production-6008.up.railway.app" // 🔁 Replace with your Railway URL
 
     private val retrofit = Retrofit.Builder()
         .baseUrl(BASE_URL)
