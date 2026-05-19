@@ -48,7 +48,7 @@ interface GameEventListener {
 object GameSocketManager {
 
     private const val TAG = "GameSocketManager"
-    private const val SERVER_URL = "https://your-app.railway.app" // 🔁 Replace with your Railway URL
+    private const val SERVER_URL = "servergame-production-6008.up.railway.app" // 🔁 Replace with your Railway URL
 
     private var socket: Socket? = null
     private var listener: GameEventListener? = null
